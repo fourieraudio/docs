@@ -7,16 +7,9 @@ sidebar_position: 1
 
 How to install and licence **De-Feedback** on your **transform**.engine!
 
-## De-Feedback FAQ
+:::info 
 
-> Which buffer sizes can I use with De-Feedback?
-
-De-Feedback on **transform**.engine currently supports the following buffer sizes:
-
-| Sample rate | Buffer size |
-| --- | --- |
-| 48 kHz | 64 or greater |
-| 96 kHz | 128 or greater |
+## Register your transform.engine for 25% off Defeedback!
 
 > How do I register my **transform**.engine to receive the discount code for Alpha Labs De-Feedback?
 
@@ -33,6 +26,19 @@ Purchase the plugin on the [Alpha Labs Audio website](https://www.alphalabsaudio
 > Will the discounted version of De-Feedback work only on the Fourier Audio **transform**.engine?
 
 This discount code is for a full license of De-Feedback that is not restricted in any way and can run on any platform.
+
+:::
+
+## De-Feedback FAQ
+
+> Which buffer sizes can I use with De-Feedback?
+
+De-Feedback on **transform**.engine currently supports the following buffer sizes:
+
+| Sample rate | Buffer size |
+| --- | --- |
+| 48 kHz | 64 or greater |
+| 96 kHz | 128 or greater |
 
 ## Installation
 
