@@ -8,28 +8,39 @@ Here you can find the latest **transform**.client:
 
 <a class="button button--lg button--primary" href="https://downloads.fourieraudio.com/transform/latest/FourierTransform-Release-1.7.0-win32.exe">transform.client Windows v1.7.0</a>
 <br/><br/>
-<a class="button button--lg button--primary" href="https://downloads.fourieraudio.com/transform/latest/FourierTransform-Release-1.7.0-arm64.zip">transform.client macOS (ARM) v1.7.0</a>
+<a class="button button--lg button--primary" href="https://downloads.fourieraudio.com/transform/latest/FourierTransform-Release-1.7.0-arm64.zip">transform.client macOS (ARM - Apple Silicon) v1.7.0</a>
 <br/><br/>
-<a class="button button--lg button--primary" href="https://downloads.fourieraudio.com/transform/latest/FourierTransform-Release-1.7.0-x64.zip">transform.client macOS (x86-64) v1.7.0</a>
+<a class="button button--lg button--primary" href="https://downloads.fourieraudio.com/transform/latest/FourierTransform-Release-1.7.0-x64.zip">transform.client macOS (x86-64 - Intel) v1.7.0</a>
 <br/><br/>
-
-# Helpful instructions!
-
-Need a shortcut to the fast lane?
-
-<a class="button button--lg button--primary" href="../manual/getting-started">Getting Started!</a>
-<br/><br/>
-
 
 :::info
 
 **Install this software onto your computer.** You will be prompted to upgrade the connected **transform**.engine if necessary.
 
-For detailed step-by-step instructions for upgrading your engine, see [Upgrade Instructions](/manual/getting-started/engine-upgrade/).
+For detailed step-by-step instructions on setting up, see [**Getting Started**](../manual/getting-started).
 
 The **transform**.client software comes with compatible engine software bundled so you can upgrade the **transform**.engine offline.
 
 :::
+
+:::warning HYPERPORT
+The DiGiCo console and associated hardware must also be running software that
+supports **HYPERPORT**.
+
+**In all cases, the DiGiCo console must be running version 22 or above.**
+:::
+
+
+
+| DiGiCo audio interface  | Minimum interface software | Support and downloads | Tech Note |
+| ----------------------- | -------------------------- | --------------------- | --------- |
+| Onboard Dante (Q1 / Q6) | `2242.4` | [Quantum software downloads](https://support.digico.biz/hc/en-gb/sections/26355528481681-Quantum) |
+| Fourier Interface Card  | `v1.0.24` | [DiGiCo support - FIC](https://support.digico.biz/hc/en-gb/articles/52315162397969-Fourier-Interface-Card-Installation-Files-For-Hyperport-Compatibility) | [TN756](https://support.digico.biz/hc/en-gb/article_attachments/52314970017425)
+| DMI-DANTE64@96z (March 2023 onwards) | `07/10/2026 + 107 + 4.2.20` | [DiGiCo support - DMI](https://support.digico.biz/hc/en-gb/articles/52237900817297-DMI-Dante64-96z-Installation-Files-For-Hyperport-Compatibility) | [TN755](https://support.digico.biz/hc/en-gb/article_attachments/52376041992337)
+
+See the assosciated documentation downloads on the
+[DiGiCo support portal](https://support.digico.biz/hc/en-gb/sections/52084551036433-HYPERPORT)
+for software requirements and update instructions for your interface.
 
 # transform.suite '26 Collection File
 
